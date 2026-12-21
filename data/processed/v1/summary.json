@@ -1,0 +1,21 @@
+{
+  "samples": 3836,
+  "rejected": 2164,
+  "splits": {
+    "train": 2872,
+    "validation": 565,
+    "test": 399
+  },
+  "pulsars": {
+    "train": 35,
+    "validation": 7,
+    "test": 8
+  },
+  "rejection_reasons": {
+    "short or degenerate profile": 2146,
+    "Only 4 common valid samples after dedispersion.": 2,
+    "Only -8 common valid samples after dedispersion.": 1,
+    "Only 3 common valid samples after dedispersion.": 2,
+    "Only 1 common valid samples after dedispersion.": 13
+  }
+}

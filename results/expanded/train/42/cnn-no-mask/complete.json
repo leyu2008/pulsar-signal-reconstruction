@@ -1,0 +1,6 @@
+{
+  "best_validation_mse": 1.0949924769491963,
+  "epochs": 30,
+  "smoke": false,
+  "test_evaluated": false
+}

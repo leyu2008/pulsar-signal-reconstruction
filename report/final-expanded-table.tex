@@ -1,0 +1,15 @@
+\begin{center}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule Mask & Missing & Linear & Spline & MLP & CNN & CNN (no mask) \\
+\midrule
+Random & 10\% & 0.02221 & 0.02094 & 0.02322 & \textbf{0.01848} & 0.01981 \\
+Random & 30\% & 0.02654 & 0.02657 & 0.02711 & \textbf{0.02383} & 0.02451 \\
+Random & 50\% & 0.03197 & 0.03534 & 0.03233 & \textbf{0.03003} & 0.03044 \\
+Block & 10\% & 0.05351 & 0.14792 & 0.05145 & \textbf{0.05069} & 0.05151 \\
+Block & 30\% & 0.06961 & 0.37093 & \textbf{0.06397} & 0.07355 & 0.07192 \\
+Block & 50\% & 0.08401 & 0.59976 & \textbf{0.07073} & 0.08182 & 0.08120 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Table 2.} Mean test RMSE with expanded training. Bold denotes the smallest mean in each row.

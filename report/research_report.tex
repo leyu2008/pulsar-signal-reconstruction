@@ -1,0 +1,102 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.85in]{geometry}
+\usepackage{booktabs,graphicx,microtype}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=black]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\title{Masked Pulsar Signal Reconstruction\\with Lightweight Neural Networks}
+\author{Independent research report}
+\date{}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Masked Pulsar Signal Reconstruction\\[2pt]
+with Lightweight Neural Networks\par}
+\vspace{5pt}
+{\normalsize Independent research report}
+\end{center}
+\begin{abstract}
+We compare linear interpolation, natural cubic splines, a multilayer perceptron (MLP), and two small one-dimensional convolutional networks on incomplete single-pulse profiles from the Parkes Transient Database II. The study uses 3,836 profiles from 50 pulsars and a source-disjoint test set of 399 profiles from eight pulsars. Random and contiguous masks conceal 10\%, 30\%, or 50\% of each profile. Three training seeds and three test mask realizations per profile and condition quantify sensitivity on the fixed split. \input{abstract-results.tex}
+\end{abstract}
+
+\section{Research question}
+Gaps in sampled time series can obscure a transient peak or alter the estimated mean signal. Linear and spline interpolation use the visible samples of one profile directly. A neural network can also use patterns learned from other profiles, which may be useful when an entire interval is unavailable. We ask whether that additional information reduces concealed-bin error on pulsars excluded from training, and whether a CNN benefits from receiving the mask as an input channel.
+
+\section{Data and preparation}
+PTD II contains single pulses from Parkes Multibeam observations and stores associated raw data segments in SQLite~\cite{ptd}. We selected 50 pulsars from those with at least 120 catalog single-pulse segments, then drew 120 segments per pulsar without ranking by signal-to-noise ratio (sampling seed 20261221). We decoded one-bit PSRFITS data and averaged the polarization streams when two were available. An initial audit of 100 separate diagnostic segments verified bit ordering, polarization averaging, and delay indices against the official reader~\cite{reader}.
+
+For the experiment, iterative three-sigma cuts on per-channel means and standard deviations flagged narrow-band outliers and constant channels. We retained segments with at least eight usable channels and at least half of their original channels. We shifted each channel by the catalog dispersion delay rounded to the nearest sample, kept the common valid time interval without wraparound, and averaged the retained channels. A minimum length of 64 native samples and a nondegenerate profile were required. Most of the 2,164 exclusions were attributed to short or degenerate valid windows. The full valid interval of each accepted profile was linearly resampled to 256 normalized-time bins, with no peak alignment.
+
+\begin{center}
+\begin{tabular}{lrr}
+\toprule Split & Pulsars & Profiles \\
+\midrule Training & 35 & 2,872 \\
+Validation & 7 & 565 \\
+Test & 8 & 399 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\section{Experimental protocol}
+\textbf{Masks.} Random masks choose a fixed number of bins without replacement. Contiguous masks choose a uniformly placed interval, with gaps permitted to touch either endpoint. We round the number of hidden bins to the nearest integer. Masks are applied to the prepared profile. Model normalization estimates the mean and standard deviation from visible bins, with a standard deviation floor of 0.01 digitized units.
+
+\textbf{Baselines and models.} Both linear interpolation and natural cubic spline use constant continuation beyond the outermost visible samples. The MLP uses hidden layers of 96 and 64 units, with 72,096 parameters. The CNN uses four width-seven convolutions with 24, 32, 24 and 1 output channels. It has 11,337 parameters with a mask input and 11,169 without it. All networks learn residual corrections to the linear interpolation. The CNN ablation omits the mask from its convolutional inputs; the common output rule still copies all visible values. Hidden-layer activations are ReLUs, and the final layers start at zero so the initial predictions reproduce the linear baseline.
+
+\textbf{Training and evaluation.} Each training epoch draws one of the six mask conditions per profile and samples a new mask. The optimized objective is per-profile normalized mean squared error on hidden bins. Adam uses a learning rate of 0.001 and batches of 64. Three runs per model use seeds 42--44, up to 30 epochs each. Early stopping uses patience five and the best mean validation loss over six fixed mask conditions. All runs use the same pulsar split.
+
+On test profiles we use three mask base seeds, 19100, 19200 and 19300, with the condition index added to each base. Every method receives the same masks. Metrics use digitized units after undoing model normalization. For each profile we compute RMSE on hidden bins, absolute peak error, and absolute mean intensity error. We average each metric within each pulsar and then average across the eight pulsars. We report the mean across the nine combinations of model training and test mask seeds, or across three test mask seeds for deterministic interpolation. Ranges across those runs describe sensitivity on this split.
+
+\section{Results}
+\input{rmse-table.tex}
+
+The downloadable metrics also include peak and mean intensity errors, with separate rows for every seed and condition. Comparisons to linear interpolation use paired masks. The eight per-pulsar comparisons from the initial seed-42 evaluation provide a separate view of heterogeneity across test sources.
+
+\newpage
+\begin{center}
+\includegraphics[width=0.84\linewidth]{../results/robustness/rmse.pdf}
+\end{center}
+\smallskip
+\textbf{Figure 1.} Macro-averaged concealed-bin RMSE across test conditions. Marks are means. Error bars span observed run minima and maxima. Both panels use logarithmic scales. The panels have different vertical limits.
+
+\section{Interpretation}
+\input{interpretation.tex}
+
+\section{Limitations}
+The benchmark studies missing bins in an already-prepared observed profile. Up- or downsampling changes the temporal resolution and can make nearby bins more dependent. The noisy complete observation is the reconstruction reference. Mean intensity in digitized units does not give calibrated fluence. Channel screening is an adaptation of the official frequency-domain approach, and residual interference can remain.
+
+The sample favors pulsars with many catalog detections and windows long enough to survive dedispersion. Only eight test pulsars contribute to the reported macro average; the observed training and masking ranges do not capture uncertainty from drawing a different set of pulsars. Repeated masks reuse the same 399 reference profiles and therefore do not increase the number of independent observations. Additional source-disjoint splits or another survey would be needed to estimate broader generalization.
+
+\newpage
+\section{Example reconstructions}
+\begin{center}
+\includegraphics[width=0.98\linewidth]{../results/robustness/examples.pdf}
+\end{center}
+\textbf{Figure 2.} Three held-out profiles with 50\% contiguous gaps from training seed 42 and mask base seed 19100. Profiles are selected at the 25th, 50th, and 75th percentiles of the paired linear-minus-MLP RMSE difference. Shading marks missing bins. The curves illustrate individual outcomes; the aggregate comparisons include all 399 test profiles.
+
+\newpage
+\section{Reproducibility}
+The project includes the source code, pinned Python dependencies, and the preprocessing manifest with catalog IDs, split assignments, and rejection reasons. The raw database is obtained from PTD II. Its extraction and the complete reconstruction experiment can be repeated using the instructions in the project README. The reported runs used a Mac CPU with four PyTorch threads and PyTorch 2.16.0.
+
+\begin{tabular}{@{}ll@{}}
+\toprule Artifact & Contents \\
+\midrule
+\texttt{data/processed/v1/manifest.json} & Sample provenance and split assignments \\
+\texttt{scripts/robustness.sh} & Train and evaluate all seeds \\
+\texttt{results/robustness/metrics.csv} & Aggregate metrics and run ranges \\
+\texttt{results/robustness/runs.csv} & Per-run metrics \\
+\texttt{results/robustness/paired\_vs\_linear.csv} & Matched RMSE comparisons \\
+\bottomrule
+\end{tabular}
+
+\section{Conclusion}
+\input{conclusion.tex}
+
+\begin{thebibliography}{9}
+\bibitem{ptd} X. Yang, S. B. Zhang, L.-Y. Tang, L. Toomey, and X.-F. Wu.
+\newblock Parkes transient events: II. Pulsar single pulses database containing raw data segment.
+\newblock 2025. \url{https://arxiv.org/abs/2508.14403}.
+\bibitem{reader} Astroyx.
+\newblock \texttt{get\_pulsar\_pub.py}, PTD II reader and preprocessing code.
+\newblock \url{https://github.com/Astroyx/Pulsar_collection/blob/main/get_pulsar_pub.py}.
+\end{thebibliography}
+\end{document}

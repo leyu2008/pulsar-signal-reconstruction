@@ -1,0 +1,16 @@
+\begin{center}
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Mask & Missing & Linear & Spline & MLP & CNN & CNN (no mask) \\
+\midrule
+Random & 10\% & 0.02221 & \textbf{0.02094} & 0.02332 & 0.02286 & 0.02258 \\
+Random & 30\% & 0.02654 & 0.02657 & 0.02738 & 0.02719 & \textbf{0.02651} \\
+Random & 50\% & 0.03197 & 0.03534 & 0.03282 & 0.03236 & \textbf{0.03182} \\
+Block & 10\% & 0.05351 & 0.14792 & \textbf{0.05222} & 0.05296 & 0.05341 \\
+Block & 30\% & 0.06961 & 0.37093 & \textbf{0.06766} & 0.07300 & 0.07339 \\
+Block & 50\% & 0.08401 & 0.59976 & \textbf{0.07727} & 0.08137 & 0.08139 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\textbf{Table 1.} Mean concealed-bin RMSE by condition. Bold indicates the smallest mean within a row.

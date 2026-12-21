@@ -214,3 +214,7 @@ as the archive includes its training logs and completion records without the
 checkpoint weights. Use a separate working copy if retaining the release outputs. The final English report source
 is `report/final_report.tex`. To rebuild the PDF from its existing figures and table,
 run `pdflatex final_report.tex` twice from `report/`.
+
+The GitHub snapshot stores both provenance manifests as `manifest.json.gz`.
+Use `gzip -dk data/processed/v1/manifest.json.gz` (and the same command for v2)
+to inspect the full JSON snapshots. A fresh preprocessing run regenerates them.

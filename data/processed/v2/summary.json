@@ -1,0 +1,52 @@
+{
+  "seed": 20261223,
+  "samples": 9887,
+  "added": 6051,
+  "rejected_additions": 4380,
+  "splits": {
+    "train": 8923,
+    "validation": 565,
+    "test": 399
+  },
+  "pulsars": {
+    "train": 55,
+    "validation": 7,
+    "test": 8
+  },
+  "selected_new_pulsars": [
+    1505,
+    1218,
+    419,
+    1665,
+    1308,
+    1016,
+    1470,
+    1012,
+    1421,
+    2326,
+    1915,
+    1268,
+    1392,
+    703,
+    837,
+    1367,
+    1209,
+    386,
+    1822,
+    504
+  ],
+  "unchanged_splits": [
+    "validation",
+    "test"
+  ],
+  "alternate_test_excluded_from_additions": [
+    391,
+    1002,
+    1257,
+    1993,
+    2040,
+    2099,
+    2224,
+    2351
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "data": "data/processed/v2/profiles.npz",
+  "out": "results/expanded/train/44/mlp",
+  "model": "mlp",
+  "no_mask": false,
+  "epochs": 30,
+  "patience": 5,
+  "seed": 44,
+  "device": "cpu",
+  "smoke": false,
+  "torch": "2.16.0",
+  "python": "3.14.6",
+  "parameters": 72096,
+  "dataset_sha256": "0fddae9c5e3b7fdc82d73b8c5fd4e2ab5689b678445e67755bfb685e896b4c59",
+  "training_samples": 8923,
+  "validation_samples": 565,
+  "criterion": "mean per-profile concealed normalized MSE; six fixed validation conditions",
+  "test_evaluated": false
+}

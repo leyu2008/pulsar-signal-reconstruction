@@ -1,0 +1,7 @@
+{
+  "original_profiles_exact": true,
+  "held_out_arrays_exact": true,
+  "segment_ids_unique": true,
+  "new_records_training_only": true,
+  "redecode_exact": 24
+}

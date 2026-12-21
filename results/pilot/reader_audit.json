@@ -1,0 +1,708 @@
+{
+  "source": "https://github.com/Astroyx/Pulsar_collection/blob/main/get_pulsar_pub.py",
+  "scope": "Bit unpacking, polarization mean and rounded delay indices only; not full reader equivalence",
+  "count": 100,
+  "all_pass": true,
+  "checks": [
+    {
+      "pulsar": "J1453-6413",
+      "segment": "PM0109_00561_3502529_3502970_1_27.05_27.05.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1453-6413",
+      "segment": "PM0109_00561_7539286_7539748_1_26.84_26.84.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1453-6413",
+      "segment": "PM0109_00561_7892474_7893006_1_26.75_26.75.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1453-6413",
+      "segment": "PM0109_00561_2469419_2469893_1_26.38_26.38.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1453-6413",
+      "segment": "PM0109_00561_2634527_2635051_1_26.28_26.28.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1453-6413",
+      "segment": "PM0109_00561_2868579_2869087_1_26.13_26.13.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1453-6413",
+      "segment": "PM0109_00561_2751529_2752189_1_26.06_26.06.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1453-6413",
+      "segment": "PM0109_00561_3489571_3490049_1_26.02_26.02.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1453-6413",
+      "segment": "PM0109_00561_6208293_6208711_1_25.98_25.98.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1453-6413",
+      "segment": "PM0109_00561_8322513_8322984_1_25.84_25.84.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1453-6413",
+      "segment": "PM0109_00561_5831387_5831837_1_25.76_25.76.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1453-6413",
+      "segment": "PM0109_00561_2604429_2604824_1_25.75_25.75.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1453-6413",
+      "segment": "PM0109_00561_349475_349935_1_25.73_25.73.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1453-6413",
+      "segment": "PM0109_00561_3698531_3698945_1_25.71_25.71.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1453-6413",
+      "segment": "PM0109_00561_4391283_4391731_1_25.63_25.63.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1453-6413",
+      "segment": "PM0109_00561_283353_283912_1_25.53_25.53.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1453-6413",
+      "segment": "PM0109_00561_3622442_3622816_1_25.46_25.46.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0837-4135",
+      "segment": "PM0034_00281_681884_682736_1_44.4_44.4.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0837-4135",
+      "segment": "PM0034_00281_6297886_6298704_1_44.05_44.05.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0837-4135",
+      "segment": "PM0034_00281_6763866_6764681_1_42.58_42.58.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0837-4135",
+      "segment": "PM0034_00281_212870_213725_1_42.55_42.55.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0837-4135",
+      "segment": "PM0034_00281_4427875_4428696_1_41.95_41.95.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0837-4135",
+      "segment": "PM0034_00281_206885_207679_1_41.55_41.55.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0837-4135",
+      "segment": "PM0034_00281_1147878_1148731_1_41.54_41.54.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0837-4135",
+      "segment": "PM0034_00281_2554881_2555737_1_41.4_41.4.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0837-4135",
+      "segment": "PM0034_00281_1610853_1611663_1_41.04_41.04.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0837-4135",
+      "segment": "PM0034_00281_4424859_4425711_1_40.92_40.92.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0837-4135",
+      "segment": "PM0034_00281_6760857_6761718_1_40.21_40.21.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0837-4135",
+      "segment": "PM0034_00281_4893898_4894686_1_40.08_40.08.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0837-4135",
+      "segment": "PM0034_00281_3961897_3962725_1_39.83_39.83.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0837-4135",
+      "segment": "PM0034_00281_687905_688740_1_39.83_39.83.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0837-4135",
+      "segment": "PM0034_00281_1616884_1617724_1_39.81_39.81.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0837-4135",
+      "segment": "PM0034_00281_5359866_5360682_1_39.78_39.78.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0837-4135",
+      "segment": "PM0034_00281_3014867_3015708_1_39.77_39.77.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1327-6222",
+      "segment": "PM0061_01631_3008187_3009637_1_27.08_27.08.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1327-6222",
+      "segment": "PM0061_01631_4354270_4355735_1_26.47_26.47.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1327-6222",
+      "segment": "PM0061_01631_4877874_4879264_1_26.16_26.16.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1327-6222",
+      "segment": "PM0061_01631_6039488_6041011_1_25.53_25.53.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1327-6222",
+      "segment": "PM0036_02441_5635445_5637023_1_25.34_25.34.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1327-6222",
+      "segment": "PM0061_01631_6664902_6666281_1_25.28_25.28.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1327-6222",
+      "segment": "PM0061_01631_6556680_6558209_1_25.13_25.13.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1327-6222",
+      "segment": "PM0061_01631_7784148_7785575_1_25.11_25.11.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1327-6222",
+      "segment": "PM0061_01631_5066407_5068064_1_25.0_25.0.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1327-6222",
+      "segment": "PM0061_01631_2569411_2570902_1_24.88_24.88.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1327-6222",
+      "segment": "PM0061_01631_1206347_1207812_1_24.56_24.56.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1327-6222",
+      "segment": "PM0043_01241_6729857_6731270_1_24.18_24.18.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1327-6222",
+      "segment": "PM0061_01631_7192644_7194184_1_24.16_24.16.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1327-6222",
+      "segment": "PM0043_01241_7923285_7924769_1_23.98_23.98.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1327-6222",
+      "segment": "PM0061_01631_6268384_6269962_1_23.96_23.96.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1327-6222",
+      "segment": "PM0036_02441_2738122_2739495_1_23.82_23.82.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1327-6222",
+      "segment": "PM0036_02441_5260296_5261836_1_23.82_23.82.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1752-2806",
+      "segment": "PM0079_015A1_266884_267314_1_37.22_37.22.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1752-2806",
+      "segment": "PM0079_015A1_743909_744319_1_36.87_36.87.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1752-2806",
+      "segment": "PM0079_015A1_374892_375342_1_36.61_36.61.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1752-2806",
+      "segment": "PM0079_015A1_806876_807324_1_36.47_36.47.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1752-2806",
+      "segment": "PM0079_015A1_41886_42293_1_36.21_36.21.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1752-2806",
+      "segment": "PM0079_015A1_239852_240305_1_36.05_36.05.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1752-2806",
+      "segment": "PM0079_015A1_1103846_1104316_1_35.68_35.68.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1752-2806",
+      "segment": "PM0079_015A1_959899_960318_1_35.49_35.49.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1752-2806",
+      "segment": "PM0079_015A1_140893_141278_1_35.41_35.41.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1752-2806",
+      "segment": "PM0079_015A1_680857_681306_1_35.37_35.37.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1752-2806",
+      "segment": "PM0079_015A1_653899_654308_1_35.26_35.26.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1752-2806",
+      "segment": "PM0079_015A1_383884_384286_1_35.1_35.1.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1752-2806",
+      "segment": "PM0079_015A1_392885_393295_1_35.05_35.05.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1752-2806",
+      "segment": "PM0079_015A1_284878_285292_1_35.02_35.02.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1752-2806",
+      "segment": "PM0079_015A1_230874_231292_1_34.97_34.97.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1752-2806",
+      "segment": "PM0079_015A1_77863_78306_1_34.76_34.76.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1752-2806",
+      "segment": "PM0079_015A1_1796910_1797339_1_34.53_34.53.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0907-5157",
+      "segment": "PM0018_00581_2161526_2162245_1_25.23_25.23.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0907-5157",
+      "segment": "PM0018_00581_6280345_6280952_1_25.12_25.12.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0907-5157",
+      "segment": "PM0018_00581_6279282_6279948_1_25.08_25.08.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0907-5157",
+      "segment": "PM0018_00581_4647419_4648134_1_24.82_24.82.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0907-5157",
+      "segment": "PM0018_00581_2419227_2419797_1_24.39_24.39.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0907-5157",
+      "segment": "PM0018_00581_879582_880250_1_24.37_24.37.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0907-5157",
+      "segment": "PM0018_00581_2390838_2391402_1_24.27_24.27.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0907-5157",
+      "segment": "PM0018_00581_5638351_5638969_1_24.06_24.06.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0907-5157",
+      "segment": "PM0018_00581_1747782_1748366_1_24.01_24.01.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0907-5157",
+      "segment": "PM0018_00581_6991311_6991942_1_23.97_23.97.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0907-5157",
+      "segment": "PM0018_00581_2122015_2122766_1_23.66_23.66.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0907-5157",
+      "segment": "PM0018_00581_1928323_1928951_1_23.56_23.56.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0907-5157",
+      "segment": "PM0018_00581_7371679_7372244_1_23.56_23.56.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0907-5157",
+      "segment": "PM0018_00581_3414138_3414764_1_23.41_23.41.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0907-5157",
+      "segment": "PM0018_00581_2162518_2163311_1_23.26_23.26.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0907-5157",
+      "segment": "PM0018_00581_7147443_7148162_1_23.23_23.23.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J0907-5157",
+      "segment": "PM0018_00581_638236_638824_1_23.22_23.22.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1001-5507",
+      "segment": "SM0003_0521_452848_453646_1_35.54_35.54.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1001-5507",
+      "segment": "SM0003_0521_475825_476634_1_34.39_34.39.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1001-5507",
+      "segment": "SM0003_0521_383884_384748_1_33.45_33.45.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1001-5507",
+      "segment": "PM0019_01631_771833_772633_1_33.02_33.02.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1001-5507",
+      "segment": "PM0011_04531_2031789_2032643_1_32.91_32.91.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1001-5507",
+      "segment": "SM0003_0521_21771_22644_1_32.79_32.79.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1001-5507",
+      "segment": "PM0019_01631_3053079_3053936_1_32.66_32.66.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1001-5507",
+      "segment": "PM0011_04531_1169873_1170698_1_32.45_32.45.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1001-5507",
+      "segment": "PM0011_04531_6692296_6693146_1_32.41_32.41.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1001-5507",
+      "segment": "SM0003_0521_67816_68643_1_32.01_32.01.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1001-5507",
+      "segment": "SM0003_0521_44807_45675_1_31.9_31.9.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1001-5507",
+      "segment": "PM0014_02721_7576322_7577154_1_31.72_31.72.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1001-5507",
+      "segment": "PM0011_04531_4548871_4549603_1_31.65_31.65.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1001-5507",
+      "segment": "PM0011_04531_5795844_5796645_1_31.6_31.6.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    },
+    {
+      "pulsar": "J1001-5507",
+      "segment": "PM0019_01631_5414809_5415669_1_31.22_31.22.sf",
+      "exact_bits": true,
+      "exact_delays": true,
+      "max_delay_difference": 0
+    }
+  ]
+}
