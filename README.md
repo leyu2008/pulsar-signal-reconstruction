@@ -1,8 +1,12 @@
 # Masked Pulsar Signal Reconstruction with Lightweight Neural Networks
 
-Can a small neural network beat interpolation when part of a real pulsar signal is missing?
-This PyTorch study benchmarks two interpolation methods and three lightweight network variants
-on 3,836 Parkes Transient Database II profiles. Training and evaluation run on a Mac CPU.
+**Le-Yu Tang**
+
+This project follows up on [PTD II](https://arxiv.org/abs/2508.14403), which I
+co-authored. It asks a question the archive makes possible: if a gap hides part
+of a recorded pulse, how much can a model recover from the visible samples?
+I scoped the study to a Mac M3 with a one-hour CPU training budget and compared
+small models against interpolation on pulsars held out by source.
 
 **Expanded training:** The latest dataset contains 9,887 profiles, including 8,923
 training profiles. On the original fixed test set at 50% contiguous missingness,
@@ -24,7 +28,25 @@ fell by 3.6% and 2.6%, respectively. Under random masking, interpolation remaine
 [Peak-visibility follow-up](results/extension/REPORT.md) ·
 [Full results](results/robustness/metrics.csv)
 
-![Example reconstructions when a contiguous gap hides the reference peak](results/extension/peak_examples.png)
+## What the models miss when the peak is hidden
+
+![Two test profiles with a hidden peak and opposite RMSE outcomes](results/extension/peak_examples.png)
+
+The panels use a 50% contiguous gap and show examples at the 10th and 90th
+percentiles of the MLP's RMSE gain. In the lower panel (catalog pulsar ID 475),
+the MLP follows the broader shape better than linear interpolation. The hidden-bin
+RMSE falls from **0.09443 to 0.04994**, while both methods have a peak error of
+**0.06073**. In the upper panel (ID 316), MLP increases the RMSE from **0.07787
+to 0.08184**, and the peak error remains **0.11796** for both methods. This is
+why the study reports peak error alongside gap RMSE.
+
+## Contributions and AI assistance
+
+Le-Yu Tang chose the research question and scope, set the Mac CPU budget, and
+obtained the PTD II archive used for this project. ChatGPT/Codex assisted with
+experiment design, implementation, local experiment runs, analysis, and drafting
+the documentation and report. The linked metrics and scripts provide the basis
+for checking the results and reproducing the case selection.
 
 ## Current dataset
 

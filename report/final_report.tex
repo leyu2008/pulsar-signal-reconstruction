@@ -5,20 +5,21 @@
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{6pt}
 \title{Masked Pulsar Signal Reconstruction\\with Lightweight Neural Networks}
-\author{Final independent research report}
+\author{Le-Yu Tang}
 \date{}
 \begin{document}
 \begin{center}
 {\LARGE\bfseries Masked Pulsar Signal Reconstruction\\[2pt]
 with Lightweight Neural Networks\par}
 \vspace{5pt}
-{\normalsize Final independent research report}
+{\normalsize Le-Yu Tang}
 \end{center}
 \begin{abstract}
 We compare linear interpolation, natural cubic splines, a multilayer perceptron (MLP), and two small one-dimensional convolutional networks on incomplete single-pulse profiles from the Parkes Transient Database II. The study uses 3,836 profiles from 50 pulsars and a source-disjoint test set of 399 profiles from eight pulsars. Random and contiguous masks conceal 10\%, 30\%, or 50\% of each profile. Three training seeds and three test mask realizations per profile and condition quantify sensitivity on the fixed split. The original MLP checkpoint family reduced RMSE by 8.0\% at 50\% contiguous missingness versus linear interpolation. An alternate split reproduced the direction of that result. Expanding training from 2,872 to 8,923 profiles reduced the MLP's RMSE by another 8.5\% on the fixed test set, to 0.07073. The expanded CNN achieved the lowest mean RMSE in the three random-mask conditions.
 \end{abstract}
 
 \section{Research question}
+This project follows up on PTD II, a study I co-authored. It was scoped to a Mac M3 CPU with a one-hour training budget.
 Gaps in sampled time series can obscure a transient peak or alter the estimated mean signal. Linear and spline interpolation use the visible samples of one profile directly. A neural network can also use patterns learned from other profiles, which may be useful when an entire interval is unavailable. We ask whether that additional information reduces concealed-bin error on pulsars excluded from training, and whether a CNN benefits from receiving the mask as an input channel.
 
 \section{Data and preparation}
@@ -77,6 +78,8 @@ For the peak analysis, all bins tied for the reference maximum had to fall insid
 \end{center}
 \textbf{Figure 2.} Hidden-peak examples at the 10th and 90th percentiles of linear-minus-MLP RMSE improvement. Both come from the original test split with training seed 42 and mask base 19100. Shading marks missing bins.
 
+In the lower panel (ID 475), MLP reduces hidden-bin RMSE from 0.09443 to 0.04994. Both methods have an absolute peak error of 0.06073. In the upper panel (ID 316), MLP raises RMSE from 0.07787 to 0.08184, and both methods have a peak error of 0.11796. The cases illustrate why hidden-bin RMSE and peak error are reported separately.
+
 \newpage
 \section{Training data expansion}
 The expanded cohort adds 6,051 profiles from PTD II and increases the number of training pulsars from 35 to 55. It retains all original profiles. The original validation and test sets are identical in both versions. Three fresh runs for each of the three model variants, with the original schedules and seeds, took 219.9 seconds in total on the Mac CPU. The test masks were paired across versions. Both interpolation baselines reproduced their original scores exactly.
@@ -119,6 +122,9 @@ The project includes the source code, pinned Python dependencies, and the prepro
 
 \section{Conclusion}
 Model choice depends on the gap pattern. In the expanded training comparison, CNN had the best average performance for scattered removals and MLP led on the longer contiguous gaps. The peak analysis shows that a sizeable reduction in gap error can coexist with only a modest improvement in peak amplitude. These findings hold for the evaluated profiles and source splits within PTD II.
+
+\section*{Contributions and AI assistance}
+Le-Yu Tang chose the research question and scope, set the Mac CPU budget, and obtained the PTD II archive. ChatGPT/Codex assisted with experiment design, implementation, local experiment runs, analysis, and drafting the report. The project repository includes the scripts and metrics used for the results reported here.
 
 \begin{thebibliography}{9}
 \bibitem{ptd} X. Yang, S. B. Zhang, L.-Y. Tang, L. Toomey, and X.-F. Wu.
