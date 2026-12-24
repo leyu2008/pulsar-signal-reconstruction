@@ -1,6 +1,6 @@
 # Masked Pulsar Signal Reconstruction with Lightweight Neural Networks
 
-**Le-Yu Tang**
+**Leyu Tang**
 
 This project follows up on [PTD II](https://arxiv.org/abs/2508.14403), which I
 co-authored. It asks a question the archive makes possible: if a gap hides part
@@ -23,26 +23,19 @@ When the gap hid the reference maximum, MLP reduced masked-bin RMSE by **18.9%**
 on the original split and **19.8%** on the alternate split. Absolute peak error
 fell by 3.6% and 2.6%, respectively. Under random masking, interpolation remained competitive.
 
-[Final research report (PDF)](output/pdf/final_report.pdf) ·
+[Illustrated research note](RESEARCH_NOTE.md) ·
 [中文项目总结](output/项目总结.md) ·
 [Peak-visibility follow-up](results/extension/REPORT.md) ·
 [Full results](results/robustness/metrics.csv)
 
-## What the models miss when the peak is hidden
-
 ![Two test profiles with a hidden peak and opposite RMSE outcomes](results/extension/peak_examples.png)
 
-The panels use a 50% contiguous gap and show examples at the 10th and 90th
-percentiles of the MLP's RMSE gain. In the lower panel (catalog pulsar ID 475),
-the MLP follows the broader shape better than linear interpolation. The hidden-bin
-RMSE falls from **0.09443 to 0.04994**, while both methods have a peak error of
-**0.06073**. In the upper panel (ID 316), MLP increases the RMSE from **0.07787
-to 0.08184**, and the peak error remains **0.11796** for both methods. This is
-why the study reports peak error alongside gap RMSE.
+The [research note](RESEARCH_NOTE.md) walks through the two cases and explains why
+a better fit across the gap can still miss the peak height.
 
 ## Contributions and AI assistance
 
-Le-Yu Tang chose the research question and scope, set the Mac CPU budget, and
+Leyu Tang chose the research question and scope, set the Mac CPU budget, and
 obtained the PTD II archive used for this project. ChatGPT/Codex assisted with
 experiment design, implementation, local experiment runs, analysis, and drafting
 the documentation and report. The linked metrics and scripts provide the basis
@@ -233,8 +226,8 @@ If using the archive, it includes the published v1 and v2 provenance snapshots
 under `data/processed/`. Move those snapshot directories aside before rebuilding
 the datasets. Both preprocessors refuse to overwrite them. Move `results/expanded/` aside too,
 as the archive includes its training logs and completion records without the
-checkpoint weights. Use a separate working copy if retaining the release outputs. The final English report source
-is `report/final_report.tex`. To rebuild the PDF from its existing figures and table,
+checkpoint weights. Use a separate working copy if retaining the release outputs. The earlier report is archived under
+`report/final_report.tex`. To rebuild the PDF from its existing figures and table,
 run `pdflatex final_report.tex` twice from `report/`.
 
 The GitHub snapshot stores both provenance manifests as `manifest.json.gz`.
